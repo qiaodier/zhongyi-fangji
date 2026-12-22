@@ -1,0 +1,4 @@
+interface:
+  display_name: "中医方剂古籍检索"
+  short_description: "查阅基础方剂的传统方义与古籍来源"
+  default_prompt: "Use $zhongyi-fangji to look up the traditional context and source of a named formula."

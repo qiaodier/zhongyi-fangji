@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "中医方剂古籍知识数据",
+  "description": "面向教育性检索的基础方剂记录；不包含剂量或临床建议。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "scope_note", "sources", "formulas"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "scope_note": { "type": "string", "minLength": 1 },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "period"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "title": { "type": "string", "minLength": 1 },
+          "period": { "type": "string", "minLength": 1 },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "formulas": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "aliases",
+          "category",
+          "source_works",
+          "traditional_actions",
+          "traditional_pattern",
+          "keywords"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "aliases": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "uniqueItems": true
+          },
+          "category": {
+            "type": "string",
+            "enum": ["解表", "清热", "泻下", "和解", "温里", "补益", "利水渗湿", "理血", "安神"]
+          },
+          "source_works": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+            "uniqueItems": true
+          },
+          "traditional_actions": { "type": "string", "minLength": 1 },
+          "traditional_pattern": { "type": "string", "minLength": 1 },
+          "safety_notes": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 },
+            "uniqueItems": true
+          },
+          "keywords": {
+            "type": "array",
+            "minItems": 2,
+            "items": { "type": "string", "minLength": 1 },
+            "uniqueItems": true
+          }
+        }
+      }
+    }
+  }
+}
