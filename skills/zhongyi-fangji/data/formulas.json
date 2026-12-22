@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "scope_note": "本数据集收录48首基础方的学习型摘要。方义和证候为项目编写的传统理论概述，不是原文引述、诊断标准或临床疗效证据；来源仅指所列古籍，不指定唯一版本。",
+  "scope_note": "本数据集收录78首基础方的学习型摘要。方义、证候及传统病证表现为项目编写的概述，不是原文引述、诊断标准或临床疗效证据；来源字段仅指所列古籍的传统归属线索，不指定唯一版本。新增条目未核实剂量使用 TODO 标记，不提供抓药参考。",
   "sources": [
     {
       "id": "shang-han-lun",
@@ -55,6 +55,24 @@
       "title": "景岳全书",
       "period": "明代",
       "note": "本项目方义为项目编写的学习摘要。"
+    },
+    {
+      "id": "yi-lin-gai-cuo",
+      "title": "医林改错",
+      "period": "清代",
+      "note": "古籍原作属公有领域；本项目不复制现代整理本。"
+    },
+    {
+      "id": "fu-qing-zhu-nu-ke",
+      "title": "傅青主女科",
+      "period": "清代",
+      "note": "传本及作者归属研究存在讨论；来源为传统文献归属线索。"
+    },
+    {
+      "id": "yi-xue-xin-wu",
+      "title": "医学心悟",
+      "period": "清代",
+      "note": "古籍原作属公有领域；方义为项目编写的摘要。"
     }
   ],
   "formulas": [
@@ -63,532 +81,1832 @@
       "name": "麻黄汤",
       "aliases": [],
       "category": "解表",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：发汗解表，宣肺平喘。",
       "traditional_pattern": "传统理论中用于外感风寒、表实无汗并见肺气不宣的证候表述。",
-      "traditional_indications": ["外感风寒表实证","无汗、恶寒发热","喘咳"],
-      "keywords": ["风寒", "无汗", "喘咳", "表实"]
+      "traditional_indications": [
+        "外感风寒表实证",
+        "无汗、恶寒发热",
+        "喘咳"
+      ],
+      "keywords": [
+        "风寒",
+        "无汗",
+        "喘咳",
+        "表实"
+      ]
     },
     {
       "id": "gui-zhi-tang",
       "name": "桂枝汤",
       "aliases": [],
       "category": "解表",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：解肌发表，调和营卫。",
       "traditional_pattern": "传统理论中以外感风寒、营卫不和及汗出恶风等表述为主要辨证语境。",
-      "traditional_indications": ["外感风寒、营卫不和证","汗出恶风","鼻鸣、干呕"],
-      "keywords": ["风寒", "汗出", "恶风", "营卫不和"]
+      "traditional_indications": [
+        "外感风寒、营卫不和证",
+        "汗出恶风",
+        "鼻鸣、干呕"
+      ],
+      "keywords": [
+        "风寒",
+        "汗出",
+        "恶风",
+        "营卫不和"
+      ]
     },
     {
       "id": "ge-gen-tang",
       "name": "葛根汤",
       "aliases": [],
       "category": "解表",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：解肌发表，生津舒筋。",
       "traditional_pattern": "传统理论中用于风寒束表、项背不舒等证候语境。",
-      "traditional_indications": ["太阳病项背强证","无汗恶风","项背拘急"],
-      "keywords": ["风寒", "项背强", "无汗", "太阳表证"]
+      "traditional_indications": [
+        "太阳病项背强证",
+        "无汗恶风",
+        "项背拘急"
+      ],
+      "keywords": [
+        "风寒",
+        "项背强",
+        "无汗",
+        "太阳表证"
+      ]
     },
     {
       "id": "xiao-qing-long-tang",
       "name": "小青龙汤",
       "aliases": [],
       "category": "解表",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：解表散寒，温肺化饮。",
       "traditional_pattern": "传统理论中用于外寒与内饮相兼、咳喘痰饮等证候语境。",
-      "traditional_indications": ["外寒内饮证","咳嗽气喘","痰涎清稀"],
-      "keywords": ["外寒", "痰饮", "咳喘", "水饮"]
+      "traditional_indications": [
+        "外寒内饮证",
+        "咳嗽气喘",
+        "痰涎清稀"
+      ],
+      "keywords": [
+        "外寒",
+        "痰饮",
+        "咳喘",
+        "水饮"
+      ]
     },
     {
       "id": "ma-xing-shi-gan-tang",
       "name": "麻黄杏仁甘草石膏汤",
-      "aliases": ["麻杏甘石汤"],
+      "aliases": [
+        "麻杏甘石汤"
+      ],
       "category": "解表",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：宣肺泄热，止咳平喘。",
       "traditional_pattern": "传统理论中用于邪热壅肺、咳喘等证候语境。",
-      "traditional_indications": ["邪热壅肺证","咳嗽气喘","发热口渴"],
-      "keywords": ["肺热", "咳嗽", "气喘", "邪热壅肺"]
+      "traditional_indications": [
+        "邪热壅肺证",
+        "咳嗽气喘",
+        "发热口渴"
+      ],
+      "keywords": [
+        "肺热",
+        "咳嗽",
+        "气喘",
+        "邪热壅肺"
+      ]
     },
     {
       "id": "yin-qiao-san",
       "name": "银翘散",
       "aliases": [],
       "category": "解表",
-      "source_works": ["wen-bing-tiao-bian"],
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
       "traditional_actions": "传统方义概述：辛凉透表，清热解毒。",
       "traditional_pattern": "传统温病理论中用于温邪初起、卫分证候等语境。",
-      "traditional_indications": ["温病初起卫分证","发热、微恶风","咽痛口渴"],
-      "keywords": ["温病", "卫分", "发热", "咽痛"]
+      "traditional_indications": [
+        "温病初起卫分证",
+        "发热、微恶风",
+        "咽痛口渴"
+      ],
+      "keywords": [
+        "温病",
+        "卫分",
+        "发热",
+        "咽痛"
+      ]
     },
     {
       "id": "sang-ju-yin",
       "name": "桑菊饮",
       "aliases": [],
       "category": "解表",
-      "source_works": ["wen-bing-tiao-bian"],
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
       "traditional_actions": "传统方义概述：疏风清热，宣肺止咳。",
       "traditional_pattern": "传统温病理论中用于风温初起、肺卫不宣而咳嗽等语境。",
-      "traditional_indications": ["风温初起、肺卫不宣证","咳嗽","微热口渴"],
-      "keywords": ["风温", "咳嗽", "肺卫", "微热"]
+      "traditional_indications": [
+        "风温初起、肺卫不宣证",
+        "咳嗽",
+        "微热口渴"
+      ],
+      "keywords": [
+        "风温",
+        "咳嗽",
+        "肺卫",
+        "微热"
+      ]
     },
     {
       "id": "bai-hu-tang",
       "name": "白虎汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：清热生津。",
       "traditional_pattern": "传统理论中用于阳明气分热盛、壮热烦渴等证候语境。",
-      "traditional_indications": ["阳明气分热盛证","壮热汗出","烦渴"],
-      "keywords": ["气分热盛", "壮热", "烦渴", "阳明"]
+      "traditional_indications": [
+        "阳明气分热盛证",
+        "壮热汗出",
+        "烦渴"
+      ],
+      "keywords": [
+        "气分热盛",
+        "壮热",
+        "烦渴",
+        "阳明"
+      ]
     },
     {
       "id": "bai-hu-jia-ren-shen-tang",
       "name": "白虎加人参汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：清热益气，生津止渴。",
       "traditional_pattern": "传统理论中用于热盛耗津、兼见气津不足表现的证候语境。",
-      "traditional_indications": ["热盛气津两伤证","汗多烦渴","倦怠乏力"],
-      "keywords": ["气津两伤", "烦渴", "热盛", "汗出"]
+      "traditional_indications": [
+        "热盛气津两伤证",
+        "汗多烦渴",
+        "倦怠乏力"
+      ],
+      "keywords": [
+        "气津两伤",
+        "烦渴",
+        "热盛",
+        "汗出"
+      ]
     },
     {
       "id": "zhu-ye-shi-gao-tang",
       "name": "竹叶石膏汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：清热生津，益气和胃。",
       "traditional_pattern": "传统理论中用于热病后期、余热未清而气津受伤等证候语境。",
-      "traditional_indications": ["热病后期余热未清证","虚烦口渴","气津不足"],
-      "keywords": ["余热", "气津不足", "胃气不和", "虚烦"]
+      "traditional_indications": [
+        "热病后期余热未清证",
+        "虚烦口渴",
+        "气津不足"
+      ],
+      "keywords": [
+        "余热",
+        "气津不足",
+        "胃气不和",
+        "虚烦"
+      ]
     },
     {
       "id": "qing-ying-tang",
       "name": "清营汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["wen-bing-tiao-bian"],
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
       "traditional_actions": "传统方义概述：清营解毒，透热养阴。",
       "traditional_pattern": "传统温病理论中用于热入营分、营阴受伤等证候语境。",
-      "traditional_indications": ["热入营分证","身热夜甚","心烦或斑疹"],
-      "keywords": ["营分", "温病", "身热", "心烦"]
+      "traditional_indications": [
+        "热入营分证",
+        "身热夜甚",
+        "心烦或斑疹"
+      ],
+      "keywords": [
+        "营分",
+        "温病",
+        "身热",
+        "心烦"
+      ]
     },
     {
       "id": "qing-hao-bie-jia-tang",
       "name": "青蒿鳖甲汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["wen-bing-tiao-bian"],
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
       "traditional_actions": "传统方义概述：养阴透热。",
       "traditional_pattern": "传统温病理论中用于温病后期、阴液受伤而余热未清等证候语境。",
-      "traditional_indications": ["阴虚余热未清证","夜热早凉","骨蒸盗汗"],
-      "keywords": ["阴虚", "余热", "夜热", "温病后期"]
+      "traditional_indications": [
+        "阴虚余热未清证",
+        "夜热早凉",
+        "骨蒸盗汗"
+      ],
+      "keywords": [
+        "阴虚",
+        "余热",
+        "夜热",
+        "温病后期"
+      ]
     },
     {
       "id": "ge-gen-qin-lian-tang",
       "name": "葛根黄芩黄连汤",
-      "aliases": ["葛根芩连汤"],
+      "aliases": [
+        "葛根芩连汤"
+      ],
       "category": "清热",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：解表清里，升清止利。",
       "traditional_pattern": "传统理论中用于表证未解、里热下利等证候语境。",
-      "traditional_indications": ["表邪未解、里热下利证","发热下利","腹痛"],
-      "keywords": ["下利", "里热", "表未解", "葛根"]
+      "traditional_indications": [
+        "表邪未解、里热下利证",
+        "发热下利",
+        "腹痛"
+      ],
+      "keywords": [
+        "下利",
+        "里热",
+        "表未解",
+        "葛根"
+      ]
     },
     {
       "id": "zhi-zi-chi-tang",
       "name": "栀子豉汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：清宣郁热，除烦。",
       "traditional_pattern": "传统理论中用于热扰胸膈、虚烦不眠等证候语境。",
-      "traditional_indications": ["热扰胸膈证","心烦不眠","胸中烦闷"],
-      "keywords": ["胸膈郁热", "虚烦", "不眠", "心中懊恼"]
+      "traditional_indications": [
+        "热扰胸膈证",
+        "心烦不眠",
+        "胸中烦闷"
+      ],
+      "keywords": [
+        "胸膈郁热",
+        "虚烦",
+        "不眠",
+        "心中懊恼"
+      ]
     },
     {
       "id": "bai-tou-weng-tang",
       "name": "白头翁汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：清热解毒，凉血止痢。",
       "traditional_pattern": "传统理论中用于热毒痢疾、下利脓血等证候语境。",
-      "traditional_indications": ["热毒痢疾证","下利脓血","腹痛里急"],
-      "keywords": ["热毒", "痢疾", "脓血", "下利"]
+      "traditional_indications": [
+        "热毒痢疾证",
+        "下利脓血",
+        "腹痛里急"
+      ],
+      "keywords": [
+        "热毒",
+        "痢疾",
+        "脓血",
+        "下利"
+      ]
     },
     {
       "id": "yin-chen-hao-tang",
       "name": "茵陈蒿汤",
       "aliases": [],
       "category": "清热",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：清热利湿退黄。",
       "traditional_pattern": "传统理论中用于湿热黄疸等证候语境。",
-      "traditional_indications": ["湿热黄疸证","身目发黄","小便不利"],
-      "keywords": ["湿热", "黄疸", "小便不利", "腹满"]
+      "traditional_indications": [
+        "湿热黄疸证",
+        "身目发黄",
+        "小便不利"
+      ],
+      "keywords": [
+        "湿热",
+        "黄疸",
+        "小便不利",
+        "腹满"
+      ]
     },
     {
       "id": "da-cheng-qi-tang",
       "name": "大承气汤",
       "aliases": [],
       "category": "泻下",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：峻下热结。",
       "traditional_pattern": "传统理论中用于阳明腑实、燥屎内结等证候语境。",
-      "traditional_indications": ["阳明腑实证","腹满便秘","潮热谵语"],
-      "keywords": ["腑实", "燥屎", "热结", "腹满"]
+      "traditional_indications": [
+        "阳明腑实证",
+        "腹满便秘",
+        "潮热谵语"
+      ],
+      "keywords": [
+        "腑实",
+        "燥屎",
+        "热结",
+        "腹满"
+      ]
     },
     {
       "id": "xiao-cheng-qi-tang",
       "name": "小承气汤",
       "aliases": [],
       "category": "泻下",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：轻下热结，除满消痞。",
       "traditional_pattern": "传统理论中用于阳明腑实较轻、燥结不甚等证候语境；具体与其他承气汤的比较见不同传本和方论。",
-      "traditional_indications": ["阳明腑实较轻证","腹胀便秘","潮热"],
-      "keywords": ["阳明腑实", "痞满", "热结", "便秘"]
+      "traditional_indications": [
+        "阳明腑实较轻证",
+        "腹胀便秘",
+        "潮热"
+      ],
+      "keywords": [
+        "阳明腑实",
+        "痞满",
+        "热结",
+        "便秘"
+      ]
     },
     {
       "id": "tiao-wei-cheng-qi-tang",
       "name": "调胃承气汤",
       "aliases": [],
       "category": "泻下",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：缓下热结，调和胃气。",
       "traditional_pattern": "传统理论中用于胃肠燥热、腑气不畅等证候语境。",
-      "traditional_indications": ["胃肠燥热证","便秘","烦热口渴"],
-      "keywords": ["胃肠燥热", "腑气不畅", "便秘", "烦热"]
+      "traditional_indications": [
+        "胃肠燥热证",
+        "便秘",
+        "烦热口渴"
+      ],
+      "keywords": [
+        "胃肠燥热",
+        "腑气不畅",
+        "便秘",
+        "烦热"
+      ]
     },
     {
       "id": "ma-zi-ren-wan",
       "name": "麻子仁丸",
-      "aliases": ["麻仁丸"],
+      "aliases": [
+        "麻仁丸"
+      ],
       "category": "泻下",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：润肠泄热，行气通便。",
       "traditional_pattern": "传统理论中用于肠胃燥热、脾约便秘等证候语境。",
-      "traditional_indications": ["脾约、肠燥便秘证","大便干结","小便频数"],
-      "keywords": ["肠燥", "便秘", "脾约", "润肠"]
+      "traditional_indications": [
+        "脾约、肠燥便秘证",
+        "大便干结",
+        "小便频数"
+      ],
+      "keywords": [
+        "肠燥",
+        "便秘",
+        "脾约",
+        "润肠"
+      ]
     },
     {
       "id": "shi-zao-tang",
       "name": "十枣汤",
       "aliases": [],
       "category": "泻下",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：攻逐水饮。",
       "traditional_pattern": "传统理论中用于悬饮、水饮内停等证候语境；属峻逐水饮的古方。",
-      "traditional_indications": ["悬饮、水饮内停证","胸胁胀满疼痛","咳唾引痛"],
-      "safety_notes": ["古方涉及峻烈逐水及有毒药物，严禁自行使用；仅供文献学习，任何医疗决策均需合格专业人员评估。"],
-      "keywords": ["悬饮", "水饮", "胸胁", "峻下"]
+      "traditional_indications": [
+        "悬饮、水饮内停证",
+        "胸胁胀满疼痛",
+        "咳唾引痛"
+      ],
+      "safety_notes": [
+        "古方涉及峻烈逐水及有毒药物，严禁自行使用；仅供文献学习，任何医疗决策均需合格专业人员评估。"
+      ],
+      "keywords": [
+        "悬饮",
+        "水饮",
+        "胸胁",
+        "峻下"
+      ]
     },
     {
       "id": "da-huang-fu-zi-tang",
       "name": "大黄附子汤",
       "aliases": [],
       "category": "泻下",
-      "source_works": ["jin-gui-yao-lue"],
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
       "traditional_actions": "传统方义概述：温里散寒，通便止痛。",
       "traditional_pattern": "传统理论中用于寒积里实、胁腹疼痛等证候语境。",
-      "traditional_indications": ["寒积里实证","胁下偏痛","腹痛便秘"],
-      "safety_notes": ["该古方涉及附子类药物，存在中毒风险；不得据古籍描述自行使用，需由合格医疗专业人员评估。"],
-      "keywords": ["寒积", "里实", "腹痛", "便秘"]
+      "traditional_indications": [
+        "寒积里实证",
+        "胁下偏痛",
+        "腹痛便秘"
+      ],
+      "safety_notes": [
+        "该古方涉及附子类药物，存在中毒风险；不得据古籍描述自行使用，需由合格医疗专业人员评估。"
+      ],
+      "keywords": [
+        "寒积",
+        "里实",
+        "腹痛",
+        "便秘"
+      ]
     },
     {
       "id": "wen-pi-tang",
       "name": "温脾汤",
       "aliases": [],
       "category": "泻下",
-      "source_works": ["bei-ji-qian-jin-yao-fang"],
+      "source_works": [
+        "bei-ji-qian-jin-yao-fang"
+      ],
       "traditional_actions": "传统方义概述：温补脾阳，攻下冷积。",
       "traditional_pattern": "传统理论中用于脾阳不足、冷积内停等证候语境。",
-      "traditional_indications": ["脾阳不足、冷积内停证","腹痛便秘","四肢不温"],
-      "keywords": ["脾阳不足", "冷积", "腹痛", "便秘"]
+      "traditional_indications": [
+        "脾阳不足、冷积内停证",
+        "腹痛便秘",
+        "四肢不温"
+      ],
+      "keywords": [
+        "脾阳不足",
+        "冷积",
+        "腹痛",
+        "便秘"
+      ]
     },
     {
       "id": "ji-chuan-jian",
       "name": "济川煎",
       "aliases": [],
       "category": "泻下",
-      "source_works": ["jing-yue-quan-shu"],
+      "source_works": [
+        "jing-yue-quan-shu"
+      ],
       "traditional_actions": "传统方义概述：温肾益精，润肠通便。",
       "traditional_pattern": "传统理论中用于肾阳不足、津液亏少所见的虚性便秘语境。",
-      "traditional_indications": ["肾虚津亏便秘证","大便秘结","腰膝酸软"],
-      "keywords": ["肾虚", "虚性便秘", "润肠", "精亏"]
+      "traditional_indications": [
+        "肾虚津亏便秘证",
+        "大便秘结",
+        "腰膝酸软"
+      ],
+      "keywords": [
+        "肾虚",
+        "虚性便秘",
+        "润肠",
+        "精亏"
+      ]
     },
     {
       "id": "xiao-chai-hu-tang",
       "name": "小柴胡汤",
       "aliases": [],
       "category": "和解",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：和解少阳。",
       "traditional_pattern": "传统理论中用于少阳枢机不利、寒热往来等证候语境。",
-      "traditional_indications": ["少阳病证","寒热往来","胸胁苦满、口苦"],
-      "keywords": ["少阳", "寒热往来", "胸胁苦满", "和解"]
+      "traditional_indications": [
+        "少阳病证",
+        "寒热往来",
+        "胸胁苦满、口苦"
+      ],
+      "keywords": [
+        "少阳",
+        "寒热往来",
+        "胸胁苦满",
+        "和解"
+      ]
     },
     {
       "id": "da-chai-hu-tang",
       "name": "大柴胡汤",
       "aliases": [],
       "category": "和解",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：和解少阳，内泻热结。",
       "traditional_pattern": "传统理论中用于少阳与阳明里实相兼等证候语境。",
-      "traditional_indications": ["少阳兼里实证","寒热往来","胸胁苦满、便秘"],
-      "keywords": ["少阳", "里实", "胸胁苦满", "便秘"]
+      "traditional_indications": [
+        "少阳兼里实证",
+        "寒热往来",
+        "胸胁苦满、便秘"
+      ],
+      "keywords": [
+        "少阳",
+        "里实",
+        "胸胁苦满",
+        "便秘"
+      ]
     },
     {
       "id": "si-ni-san",
       "name": "四逆散",
       "aliases": [],
       "category": "和解",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：透邪解郁，疏肝理脾。",
       "traditional_pattern": "传统理论中用于阳郁厥逆、肝脾气机不畅等证候语境。",
-      "traditional_indications": ["阳郁厥逆证","手足不温","胁肋或脘腹胀痛"],
-      "keywords": ["阳郁", "肝脾不和", "气机不畅", "胁肋"]
+      "traditional_indications": [
+        "阳郁厥逆证",
+        "手足不温",
+        "胁肋或脘腹胀痛"
+      ],
+      "keywords": [
+        "阳郁",
+        "肝脾不和",
+        "气机不畅",
+        "胁肋"
+      ]
     },
     {
       "id": "ban-xia-xie-xin-tang",
       "name": "半夏泻心汤",
       "aliases": [],
       "category": "和解",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：寒热平调，散结除痞。",
       "traditional_pattern": "传统理论中用于寒热错杂、中焦升降失调所见心下痞等证候语境。",
-      "traditional_indications": ["寒热错杂、心下痞证","心下痞满","恶心呕吐或肠鸣下利"],
-      "keywords": ["寒热错杂", "心下痞", "中焦", "呕"]
+      "traditional_indications": [
+        "寒热错杂、心下痞证",
+        "心下痞满",
+        "恶心呕吐或肠鸣下利"
+      ],
+      "keywords": [
+        "寒热错杂",
+        "心下痞",
+        "中焦",
+        "呕"
+      ]
     },
     {
       "id": "xuan-fu-dai-zhe-tang",
       "name": "旋覆代赭汤",
       "aliases": [],
       "category": "和解",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：降逆化痰，益气和胃。",
       "traditional_pattern": "传统理论中用于胃虚痰阻、气逆不降等证候语境。",
-      "traditional_indications": ["胃虚痰阻、气逆证","嗳气频作","呃逆、痰涎"],
-      "keywords": ["胃虚", "痰阻", "嗳气", "气逆"]
+      "traditional_indications": [
+        "胃虚痰阻、气逆证",
+        "嗳气频作",
+        "呃逆、痰涎"
+      ],
+      "keywords": [
+        "胃虚",
+        "痰阻",
+        "嗳气",
+        "气逆"
+      ]
     },
     {
       "id": "xiao-yao-san",
       "name": "逍遥散",
       "aliases": [],
       "category": "和解",
-      "source_works": ["tai-ping-hui-min-he-ji-ju-fang"],
+      "source_works": [
+        "tai-ping-hui-min-he-ji-ju-fang"
+      ],
       "traditional_actions": "传统方义概述：疏肝解郁，养血健脾。",
       "traditional_pattern": "传统理论中用于肝郁血虚、脾失健运等证候语境。",
-      "traditional_indications": ["肝郁血虚、脾弱证","胁肋胀痛","月经不调或倦怠食少"],
-      "keywords": ["肝郁", "血虚", "脾虚", "胁痛"]
+      "traditional_indications": [
+        "肝郁血虚、脾弱证",
+        "胁肋胀痛",
+        "月经不调或倦怠食少"
+      ],
+      "keywords": [
+        "肝郁",
+        "血虚",
+        "脾虚",
+        "胁痛"
+      ]
     },
     {
       "id": "li-zhong-wan",
       "name": "理中丸",
-      "aliases": ["人参汤"],
+      "aliases": [
+        "人参汤"
+      ],
       "category": "温里",
-      "source_works": ["shang-han-lun", "jin-gui-yao-lue"],
+      "source_works": [
+        "shang-han-lun",
+        "jin-gui-yao-lue"
+      ],
       "traditional_actions": "传统方义概述：温中祛寒，补气健脾。",
       "traditional_pattern": "传统理论中用于中焦虚寒、脾胃运化失常等证候语境。",
-      "traditional_indications": ["脾胃虚寒证","脘腹冷痛","呕吐泄泻"],
-      "keywords": ["中焦虚寒", "脾胃虚寒", "腹痛", "呕吐"]
+      "traditional_indications": [
+        "脾胃虚寒证",
+        "脘腹冷痛",
+        "呕吐泄泻"
+      ],
+      "keywords": [
+        "中焦虚寒",
+        "脾胃虚寒",
+        "腹痛",
+        "呕吐"
+      ]
     },
     {
       "id": "si-ni-tang",
       "name": "四逆汤",
       "aliases": [],
       "category": "温里",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：回阳救逆。",
       "traditional_pattern": "传统理论中用于少阴阳衰、四肢厥冷等危重证候的古典表述。",
-      "traditional_indications": ["少阴阳衰证","四肢厥冷","脉微等危重古典表现"],
-      "safety_notes": ["该古方涉及附子类药物，存在中毒风险；不得据古籍描述自行使用，需由合格医疗专业人员评估。"],
-      "keywords": ["少阴", "阳衰", "厥冷", "回阳"]
+      "traditional_indications": [
+        "少阴阳衰证",
+        "四肢厥冷",
+        "脉微等危重古典表现"
+      ],
+      "safety_notes": [
+        "该古方涉及附子类药物，存在中毒风险；不得据古籍描述自行使用，需由合格医疗专业人员评估。"
+      ],
+      "keywords": [
+        "少阴",
+        "阳衰",
+        "厥冷",
+        "回阳"
+      ]
     },
     {
       "id": "dang-gui-si-ni-tang",
       "name": "当归四逆汤",
       "aliases": [],
       "category": "温里",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：温经散寒，养血通脉。",
       "traditional_pattern": "传统理论中用于血虚寒厥、经脉失温等证候语境。",
-      "traditional_indications": ["血虚寒厥证","手足厥寒","脉细等古典脉象表述"],
-      "keywords": ["血虚", "寒厥", "手足冷", "经脉"]
+      "traditional_indications": [
+        "血虚寒厥证",
+        "手足厥寒",
+        "脉细等古典脉象表述"
+      ],
+      "keywords": [
+        "血虚",
+        "寒厥",
+        "手足冷",
+        "经脉"
+      ]
     },
     {
       "id": "wu-zhu-yu-tang",
       "name": "吴茱萸汤",
       "aliases": [],
       "category": "温里",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：温中补虚，降逆止呕。",
       "traditional_pattern": "传统理论中用于胃寒上逆、肝胃虚寒等证候语境。",
-      "traditional_indications": ["肝胃虚寒、浊阴上逆证","呕吐涎沫","巅顶头痛或胃脘冷痛"],
-      "keywords": ["胃寒", "虚寒", "呕吐", "头痛"]
+      "traditional_indications": [
+        "肝胃虚寒、浊阴上逆证",
+        "呕吐涎沫",
+        "巅顶头痛或胃脘冷痛"
+      ],
+      "keywords": [
+        "胃寒",
+        "虚寒",
+        "呕吐",
+        "头痛"
+      ]
     },
     {
       "id": "xiao-jian-zhong-tang",
       "name": "小建中汤",
       "aliases": [],
       "category": "温里",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：温中补虚，和里缓急。",
       "traditional_pattern": "传统理论中用于中焦虚寒、腹中拘急疼痛等证候语境。",
-      "traditional_indications": ["中焦虚寒、虚劳里急证","腹中拘急疼痛","喜温喜按、倦怠"],
-      "keywords": ["中焦虚寒", "腹痛", "虚劳", "缓急"]
+      "traditional_indications": [
+        "中焦虚寒、虚劳里急证",
+        "腹中拘急疼痛",
+        "喜温喜按、倦怠"
+      ],
+      "keywords": [
+        "中焦虚寒",
+        "腹痛",
+        "虚劳",
+        "缓急"
+      ]
     },
     {
       "id": "zhen-wu-tang",
       "name": "真武汤",
       "aliases": [],
       "category": "温里",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：温阳利水。",
       "traditional_pattern": "传统理论中用于脾肾阳虚、水气内停等证候语境。",
-      "traditional_indications": ["脾肾阳虚、水气内停证","小便不利或水肿","眩悸、四肢沉重"],
-      "keywords": ["阳虚", "水气", "眩悸", "小便不利"]
+      "traditional_indications": [
+        "脾肾阳虚、水气内停证",
+        "小便不利或水肿",
+        "眩悸、四肢沉重"
+      ],
+      "keywords": [
+        "阳虚",
+        "水气",
+        "眩悸",
+        "小便不利"
+      ]
     },
     {
       "id": "si-jun-zi-tang",
       "name": "四君子汤",
       "aliases": [],
       "category": "补益",
-      "source_works": ["tai-ping-hui-min-he-ji-ju-fang"],
+      "source_works": [
+        "tai-ping-hui-min-he-ji-ju-fang"
+      ],
       "traditional_actions": "传统方义概述：益气健脾。",
       "traditional_pattern": "传统理论中用于脾胃气虚、运化乏力等证候语境。",
-      "traditional_indications": ["脾胃气虚证","食少便溏","倦怠乏力"],
-      "keywords": ["脾胃气虚", "乏力", "食少", "气短"]
+      "traditional_indications": [
+        "脾胃气虚证",
+        "食少便溏",
+        "倦怠乏力"
+      ],
+      "keywords": [
+        "脾胃气虚",
+        "乏力",
+        "食少",
+        "气短"
+      ]
     },
     {
       "id": "si-wu-tang",
       "name": "四物汤",
       "aliases": [],
       "category": "补益",
-      "source_works": ["tai-ping-hui-min-he-ji-ju-fang"],
+      "source_works": [
+        "tai-ping-hui-min-he-ji-ju-fang"
+      ],
       "traditional_actions": "传统方义概述：补血调血。",
       "traditional_pattern": "传统理论中用于营血不足等证候语境，常见于传统妇科方论。",
-      "traditional_indications": ["营血不足证","面色少华、头晕","月经量少或不调"],
-      "keywords": ["血虚", "营血不足", "月经", "调血"]
+      "traditional_indications": [
+        "营血不足证",
+        "面色少华、头晕",
+        "月经量少或不调"
+      ],
+      "keywords": [
+        "血虚",
+        "营血不足",
+        "月经",
+        "调血"
+      ]
     },
     {
       "id": "liu-wei-di-huang-wan",
       "name": "六味地黄丸",
-      "aliases": ["六味丸"],
+      "aliases": [
+        "六味丸"
+      ],
       "category": "补益",
-      "source_works": ["xiao-er-yao-zheng-zhi-jue"],
+      "source_works": [
+        "xiao-er-yao-zheng-zhi-jue"
+      ],
       "traditional_actions": "传统方义概述：滋补肝肾。",
       "traditional_pattern": "传统理论中用于肝肾阴虚等证候语境。",
-      "traditional_indications": ["肝肾阴虚证","腰膝酸软","潮热盗汗"],
-      "keywords": ["肝肾阴虚", "腰膝酸软", "潮热", "滋阴"]
+      "traditional_indications": [
+        "肝肾阴虚证",
+        "腰膝酸软",
+        "潮热盗汗"
+      ],
+      "keywords": [
+        "肝肾阴虚",
+        "腰膝酸软",
+        "潮热",
+        "滋阴"
+      ]
     },
     {
       "id": "bu-zhong-yi-qi-tang",
       "name": "补中益气汤",
       "aliases": [],
       "category": "补益",
-      "source_works": ["pi-wei-lun"],
+      "source_works": [
+        "pi-wei-lun"
+      ],
       "traditional_actions": "传统方义概述：补中益气，升阳举陷。",
       "traditional_pattern": "传统理论中用于中气不足、清阳不升等证候语境。",
-      "traditional_indications": ["中气不足、清阳不升证","倦怠乏力、食少","久泻或气虚下陷的古典表述"],
-      "keywords": ["中气不足", "气虚", "升阳", "乏力"]
+      "traditional_indications": [
+        "中气不足、清阳不升证",
+        "倦怠乏力、食少",
+        "久泻或气虚下陷的古典表述"
+      ],
+      "keywords": [
+        "中气不足",
+        "气虚",
+        "升阳",
+        "乏力"
+      ]
     },
     {
       "id": "dang-gui-bu-xue-tang",
       "name": "当归补血汤",
       "aliases": [],
       "category": "补益",
-      "source_works": ["nei-wai-shang-bian-huo-lun"],
+      "source_works": [
+        "nei-wai-shang-bian-huo-lun"
+      ],
       "traditional_actions": "传统方义概述：补气生血。",
       "traditional_pattern": "传统理论中用于血虚而气亦不足等证候语境。",
-      "traditional_indications": ["气血不足证","倦怠乏力","肌热面赤的古典表述"],
-      "keywords": ["血虚", "气虚", "补气生血", "发热"]
+      "traditional_indications": [
+        "气血不足证",
+        "倦怠乏力",
+        "肌热面赤的古典表述"
+      ],
+      "keywords": [
+        "血虚",
+        "气虚",
+        "补气生血",
+        "发热"
+      ]
     },
     {
       "id": "shen-qi-wan",
       "name": "肾气丸",
-      "aliases": ["八味肾气丸", "金匮肾气丸"],
+      "aliases": [
+        "八味肾气丸",
+        "金匮肾气丸"
+      ],
       "category": "补益",
-      "source_works": ["jin-gui-yao-lue"],
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
       "traditional_actions": "传统方义概述：温补肾阳，化气行水。",
       "traditional_pattern": "传统理论中用于肾阳不足、气化不利等证候语境。",
-      "traditional_indications": ["肾阳不足、气化不利证","腰膝酸软、畏寒","小便不利或频数"],
-      "keywords": ["肾阳不足", "气化", "腰膝", "小便"]
+      "traditional_indications": [
+        "肾阳不足、气化不利证",
+        "腰膝酸软、畏寒",
+        "小便不利或频数"
+      ],
+      "keywords": [
+        "肾阳不足",
+        "气化",
+        "腰膝",
+        "小便"
+      ]
     },
     {
       "id": "wu-ling-san",
       "name": "五苓散",
       "aliases": [],
       "category": "利水渗湿",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：利水渗湿，温阳化气。",
       "traditional_pattern": "传统理论中用于水湿内停、膀胱气化不利等证候语境。",
-      "traditional_indications": ["膀胱气化不利、水湿内停证","小便不利","口渴、眩晕或水肿"],
-      "keywords": ["水湿", "小便不利", "水饮", "气化"]
+      "traditional_indications": [
+        "膀胱气化不利、水湿内停证",
+        "小便不利",
+        "口渴、眩晕或水肿"
+      ],
+      "keywords": [
+        "水湿",
+        "小便不利",
+        "水饮",
+        "气化"
+      ]
     },
     {
       "id": "zhu-ling-tang",
       "name": "猪苓汤",
       "aliases": [],
       "category": "利水渗湿",
-      "source_works": ["shang-han-lun"],
+      "source_works": [
+        "shang-han-lun"
+      ],
       "traditional_actions": "传统方义概述：利水养阴清热。",
       "traditional_pattern": "传统理论中用于水热互结、兼有阴津受伤等证候语境。",
-      "traditional_indications": ["水热互结证","小便不利","发热口渴"],
-      "keywords": ["水热", "小便不利", "阴伤", "发热"]
+      "traditional_indications": [
+        "水热互结证",
+        "小便不利",
+        "发热口渴"
+      ],
+      "keywords": [
+        "水热",
+        "小便不利",
+        "阴伤",
+        "发热"
+      ]
     },
     {
       "id": "ling-gui-zhu-gan-tang",
       "name": "苓桂术甘汤",
       "aliases": [],
       "category": "利水渗湿",
-      "source_works": ["jin-gui-yao-lue"],
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
       "traditional_actions": "传统方义概述：温阳化饮，健脾利水。",
       "traditional_pattern": "传统理论中用于中阳不足、水饮上逆等证候语境。",
-      "traditional_indications": ["中阳不足、水饮上逆证","心悸眩晕","胸胁支满、短气"],
-      "keywords": ["水饮", "中阳不足", "心悸", "眩晕"]
+      "traditional_indications": [
+        "中阳不足、水饮上逆证",
+        "心悸眩晕",
+        "胸胁支满、短气"
+      ],
+      "keywords": [
+        "水饮",
+        "中阳不足",
+        "心悸",
+        "眩晕"
+      ]
     },
     {
       "id": "suan-zao-ren-tang",
       "name": "酸枣仁汤",
       "aliases": [],
       "category": "安神",
-      "source_works": ["jin-gui-yao-lue"],
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
       "traditional_actions": "传统方义概述：养血安神，清热除烦。",
       "traditional_pattern": "传统理论中用于虚劳、虚烦不眠等证候语境。",
-      "traditional_indications": ["虚劳虚烦不眠证","失眠多梦","心悸盗汗"],
-      "keywords": ["虚烦", "不眠", "心悸", "养血"]
+      "traditional_indications": [
+        "虚劳虚烦不眠证",
+        "失眠多梦",
+        "心悸盗汗"
+      ],
+      "keywords": [
+        "虚烦",
+        "不眠",
+        "心悸",
+        "养血"
+      ]
     },
     {
       "id": "gui-zhi-fu-ling-wan",
       "name": "桂枝茯苓丸",
       "aliases": [],
       "category": "理血",
-      "source_works": ["jin-gui-yao-lue"],
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
       "traditional_actions": "传统方义概述：活血化瘀，缓消癥块。",
       "traditional_pattern": "传统理论中用于瘀血阻滞、癥积等证候语境。",
-      "traditional_indications": ["瘀血内阻证","少腹宿有癥块","经行腹痛等古典妇科表述"],
-      "safety_notes": ["孕期、异常出血或合用抗凝/抗血小板药物时不得自行使用；应先咨询合格医疗专业人员。"],
-      "keywords": ["瘀血", "癥积", "活血", "冲任"]
+      "traditional_indications": [
+        "瘀血内阻证",
+        "少腹宿有癥块",
+        "经行腹痛等古典妇科表述"
+      ],
+      "safety_notes": [
+        "孕期、异常出血或合用抗凝/抗血小板药物时不得自行使用；应先咨询合格医疗专业人员。"
+      ],
+      "keywords": [
+        "瘀血",
+        "癥积",
+        "活血",
+        "冲任"
+      ]
     },
     {
       "id": "wen-jing-tang",
       "name": "温经汤",
       "aliases": [],
       "category": "理血",
-      "source_works": ["jin-gui-yao-lue"],
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
       "traditional_actions": "传统方义概述：温经散寒，养血祛瘀。",
       "traditional_pattern": "传统理论中用于冲任虚寒、瘀血内阻等证候语境。",
-      "traditional_indications": ["冲任虚寒、瘀血阻滞证","月经不调或经行腹痛","手掌烦热、唇口干燥"],
-      "keywords": ["冲任", "虚寒", "瘀血", "月经"]
+      "traditional_indications": [
+        "冲任虚寒、瘀血阻滞证",
+        "月经不调或经行腹痛",
+        "手掌烦热、唇口干燥"
+      ],
+      "keywords": [
+        "冲任",
+        "虚寒",
+        "瘀血",
+        "月经"
+      ]
+    },
+    {
+      "id": "zeng-ye-tang",
+      "name": "增液汤",
+      "aliases": [],
+      "category": "清热",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：增液润燥。",
+      "traditional_pattern": "传统理论中用于热病津液耗伤、肠燥便秘。",
+      "traditional_indications": [
+        "阳明温病津亏证",
+        "口渴咽干",
+        "大便秘结"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "温病",
+        "津亏",
+        "便秘"
+      ]
+    },
+    {
+      "id": "zeng-ye-cheng-qi-tang",
+      "name": "增液承气汤",
+      "aliases": [],
+      "category": "泻下",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：滋阴增液，通便泄热。",
+      "traditional_pattern": "传统理论中用于热结阴亏、燥屎内结。",
+      "traditional_indications": [
+        "热结阴亏证",
+        "大便秘结",
+        "口干唇燥"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "温病",
+        "热结",
+        "阴亏"
+      ]
+    },
+    {
+      "id": "sha-shen-mai-dong-tang",
+      "name": "沙参麦冬汤",
+      "aliases": [],
+      "category": "清热",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：清养肺胃，生津润燥。",
+      "traditional_pattern": "传统理论中用于燥伤肺胃、津液受损。",
+      "traditional_indications": [
+        "燥伤肺胃证",
+        "干咳少痰",
+        "咽干口渴"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "肺燥",
+        "胃阴不足",
+        "干咳"
+      ]
+    },
+    {
+      "id": "sang-xing-tang",
+      "name": "桑杏汤",
+      "aliases": [],
+      "category": "清热",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：清宣温燥，润肺止咳。",
+      "traditional_pattern": "传统理论中用于外感温燥、肺津受伤。",
+      "traditional_indications": [
+        "外感温燥证",
+        "身热不甚、干咳",
+        "口渴咽干"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "温燥",
+        "干咳",
+        "肺津"
+      ]
+    },
+    {
+      "id": "xing-su-san",
+      "name": "杏苏散",
+      "aliases": [],
+      "category": "解表",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：轻宣凉燥，理肺化痰。",
+      "traditional_pattern": "传统理论中用于外感凉燥、肺气不宣。",
+      "traditional_indications": [
+        "外感凉燥证",
+        "恶寒无汗",
+        "咳嗽痰稀"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "凉燥",
+        "恶寒",
+        "咳嗽"
+      ]
+    },
+    {
+      "id": "xin-jia-xiang-ru-yin",
+      "name": "新加香薷饮",
+      "aliases": [],
+      "category": "解表",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：祛暑解表，清热化湿。",
+      "traditional_pattern": "传统理论中用于暑温夹湿、表寒里热。",
+      "traditional_indications": [
+        "暑湿外感证",
+        "发热头痛",
+        "口渴、无汗或汗出不畅"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "暑湿",
+        "发热",
+        "头痛"
+      ]
+    },
+    {
+      "id": "qing-luo-yin",
+      "name": "清络饮",
+      "aliases": [],
+      "category": "清热",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：清解暑热余邪。",
+      "traditional_pattern": "传统理论中用于暑温后期余邪未尽。",
+      "traditional_indications": [
+        "暑温余邪证",
+        "身热不退",
+        "口渴、脉虚等传统表述"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "暑温",
+        "余邪",
+        "口渴"
+      ]
+    },
+    {
+      "id": "yi-wei-tang",
+      "name": "益胃汤",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：养阴益胃，生津止渴。",
+      "traditional_pattern": "传统理论中用于胃阴不足。",
+      "traditional_indications": [
+        "胃阴不足证",
+        "口燥咽干",
+        "饥不欲食"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "胃阴虚",
+        "口干",
+        "食少"
+      ]
+    },
+    {
+      "id": "ling-jiao-gou-teng-tang",
+      "name": "羚角钩藤汤",
+      "aliases": [],
+      "category": "治风",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：凉肝息风，增液舒筋。",
+      "traditional_pattern": "传统理论中用于热盛动风、肝风内动。",
+      "traditional_indications": [
+        "热盛动风证",
+        "高热烦躁",
+        "手足抽搐等危急表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "温病",
+        "动风",
+        "抽搐"
+      ]
+    },
+    {
+      "id": "da-ding-feng-zhu",
+      "name": "大定风珠",
+      "aliases": [],
+      "category": "治风",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：滋阴息风。",
+      "traditional_pattern": "传统理论中用于温病后期阴虚风动。",
+      "traditional_indications": [
+        "阴虚风动证",
+        "手足蠕动",
+        "神倦、舌绛少苔等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "温病后期",
+        "阴虚",
+        "风动"
+      ]
+    },
+    {
+      "id": "e-jiao-ji-zi-huang-tang",
+      "name": "阿胶鸡子黄汤",
+      "aliases": [],
+      "category": "治风",
+      "source_works": [
+        "wen-bing-tiao-bian"
+      ],
+      "traditional_actions": "传统方义概述：滋阴养血，柔肝息风。",
+      "traditional_pattern": "传统理论中用于热病后期阴血亏虚、虚风内动。",
+      "traditional_indications": [
+        "阴血亏虚、虚风内动证",
+        "筋脉拘急",
+        "手足蠕动等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "温病",
+        "阴血不足",
+        "虚风"
+      ]
+    },
+    {
+      "id": "tong-qiao-huo-xue-tang",
+      "name": "通窍活血汤",
+      "aliases": [],
+      "category": "理血",
+      "source_works": [
+        "yi-lin-gai-cuo"
+      ],
+      "traditional_actions": "传统方义概述：活血通窍。",
+      "traditional_pattern": "传统理论中用于瘀阻头面、清窍不利。",
+      "traditional_indications": [
+        "瘀阻头面证",
+        "头痛或头部外伤后不适",
+        "面色晦暗等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "血瘀",
+        "头痛",
+        "头面"
+      ]
+    },
+    {
+      "id": "ge-xia-zhu-yu-tang",
+      "name": "膈下逐瘀汤",
+      "aliases": [],
+      "category": "理血",
+      "source_works": [
+        "yi-lin-gai-cuo"
+      ],
+      "traditional_actions": "传统方义概述：活血祛瘀，行气止痛。",
+      "traditional_pattern": "传统理论中用于膈下瘀血积块、气滞血瘀。",
+      "traditional_indications": [
+        "膈下瘀血证",
+        "腹中积块",
+        "痛处固定或胀痛"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "瘀血",
+        "腹痛",
+        "积块"
+      ]
+    },
+    {
+      "id": "shao-fu-zhu-yu-tang",
+      "name": "少腹逐瘀汤",
+      "aliases": [],
+      "category": "理血",
+      "source_works": [
+        "yi-lin-gai-cuo"
+      ],
+      "traditional_actions": "传统方义概述：活血祛瘀，温经止痛。",
+      "traditional_pattern": "传统理论中用于少腹寒凝血瘀等传统妇科证候。",
+      "traditional_indications": [
+        "少腹寒凝血瘀证",
+        "少腹冷痛",
+        "经行腹痛等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "妇科",
+        "少腹痛",
+        "血瘀"
+      ]
+    },
+    {
+      "id": "shen-tong-zhu-yu-tang",
+      "name": "身痛逐瘀汤",
+      "aliases": [],
+      "category": "理血",
+      "source_works": [
+        "yi-lin-gai-cuo"
+      ],
+      "traditional_actions": "传统方义概述：活血行气，祛瘀通络。",
+      "traditional_pattern": "传统理论中用于气血痹阻、瘀血身痛。",
+      "traditional_indications": [
+        "气血痹阻证",
+        "周身疼痛有定处",
+        "肩臂或腰腿痛"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "瘀血",
+        "身痛",
+        "痹证"
+      ]
+    },
+    {
+      "id": "wan-dai-tang",
+      "name": "完带汤",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "fu-qing-zhu-nu-ke"
+      ],
+      "traditional_actions": "传统方义概述：补脾疏肝，化湿止带。",
+      "traditional_pattern": "传统理论中用于脾虚肝郁、湿浊下注等传统妇科证候。",
+      "traditional_indications": [
+        "脾虚肝郁湿盛证",
+        "带下量多",
+        "倦怠、胸胁不舒"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "妇科",
+        "带下",
+        "脾虚"
+      ]
+    },
+    {
+      "id": "yi-huang-tang",
+      "name": "易黄汤",
+      "aliases": [],
+      "category": "清热",
+      "source_works": [
+        "fu-qing-zhu-nu-ke"
+      ],
+      "traditional_actions": "传统方义概述：固肾止带，清热祛湿。",
+      "traditional_pattern": "传统理论中用于肾虚湿热、带下等传统妇科证候。",
+      "traditional_indications": [
+        "肾虚湿热带下证",
+        "带下色黄量多",
+        "腰酸乏力等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "妇科",
+        "带下",
+        "湿热"
+      ]
+    },
+    {
+      "id": "gu-yin-jian",
+      "name": "固阴煎",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "jing-yue-quan-shu"
+      ],
+      "traditional_actions": "传统方义概述：补肾调经，固冲止带。",
+      "traditional_pattern": "传统理论中用于肾气不固、冲任失摄等传统妇科证候。",
+      "traditional_indications": [
+        "肾气不固证",
+        "月经不调",
+        "带下或胎动不安等传统表述"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "妇科",
+        "肾虚",
+        "月经不调"
+      ]
+    },
+    {
+      "id": "jiao-ai-tang",
+      "name": "胶艾汤",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
+      "traditional_actions": "传统方义概述：养血止血，调经安胎。",
+      "traditional_pattern": "传统理论中用于冲任虚损、漏下及妊娠下血等传统妇科证候。",
+      "traditional_indications": [
+        "冲任虚损证",
+        "漏下或经血不止",
+        "妊娠下血等古典表述"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "妇科",
+        "漏下",
+        "冲任"
+      ]
+    },
+    {
+      "id": "mai-men-dong-tang",
+      "name": "麦门冬汤",
+      "aliases": [],
+      "category": "治燥",
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
+      "traditional_actions": "传统方义概述：滋养肺胃，降逆下气。",
+      "traditional_pattern": "传统理论中用于肺胃阴虚、虚火上逆。",
+      "traditional_indications": [
+        "肺胃阴虚证",
+        "咳逆上气",
+        "咽喉不利、口干"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "肺胃阴虚",
+        "咳逆",
+        "咽干"
+      ]
+    },
+    {
+      "id": "fang-ji-huang-qi-tang",
+      "name": "防己黄芪汤",
+      "aliases": [],
+      "category": "祛湿",
+      "source_works": [
+        "jin-gui-yao-lue"
+      ],
+      "traditional_actions": "传统方义概述：益气祛风，健脾利水。",
+      "traditional_pattern": "传统理论中用于表虚不固、风湿或水湿停留。",
+      "traditional_indications": [
+        "表虚风水证",
+        "身重或浮肿",
+        "汗出恶风"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "风水",
+        "浮肿",
+        "表虚"
+      ]
+    },
+    {
+      "id": "xie-huang-san",
+      "name": "泻黄散",
+      "aliases": [],
+      "category": "清热",
+      "source_works": [
+        "xiao-er-yao-zheng-zhi-jue"
+      ],
+      "traditional_actions": "传统方义概述：清泻脾胃伏火。",
+      "traditional_pattern": "传统理论中用于脾胃伏火、口舌生疮等儿科方证语境。",
+      "traditional_indications": [
+        "脾胃伏火证",
+        "口疮、口渴",
+        "烦热易饥等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "儿科",
+        "脾胃伏火",
+        "口疮"
+      ]
+    },
+    {
+      "id": "qi-wei-bai-zhu-san",
+      "name": "七味白术散",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "xiao-er-yao-zheng-zhi-jue"
+      ],
+      "traditional_actions": "传统方义概述：健脾益气，和胃生津。",
+      "traditional_pattern": "传统理论中用于脾胃虚弱、津气不足等儿科方证语境。",
+      "traditional_indications": [
+        "脾胃虚弱证",
+        "食少便溏",
+        "口渴、消瘦等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "儿科",
+        "脾胃虚弱",
+        "便溏"
+      ]
+    },
+    {
+      "id": "yi-gong-san",
+      "name": "异功散",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "xiao-er-yao-zheng-zhi-jue"
+      ],
+      "traditional_actions": "传统方义概述：益气健脾，行气和胃。",
+      "traditional_pattern": "传统理论中用于脾胃气虚兼气滞等儿科方证语境。",
+      "traditional_indications": [
+        "脾胃气虚证",
+        "食少便溏",
+        "胸脘痞闷"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "儿科",
+        "食少",
+        "脾胃气虚"
+      ]
+    },
+    {
+      "id": "xie-qing-wan",
+      "name": "泻青丸",
+      "aliases": [],
+      "category": "清热",
+      "source_works": [
+        "xiao-er-yao-zheng-zhi-jue"
+      ],
+      "traditional_actions": "传统方义概述：清肝泻火。",
+      "traditional_pattern": "传统理论中用于肝经实火、目赤烦躁等儿科方证语境。",
+      "traditional_indications": [
+        "肝经实火证",
+        "目赤肿痛",
+        "烦躁易怒"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "儿科",
+        "肝火",
+        "目赤"
+      ]
+    },
+    {
+      "id": "bu-fei-e-jiao-tang",
+      "name": "补肺阿胶汤",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "xiao-er-yao-zheng-zhi-jue"
+      ],
+      "traditional_actions": "传统方义概述：养阴补肺，清热止咳。",
+      "traditional_pattern": "传统理论中用于肺虚有热、咳嗽气促等儿科方证语境。",
+      "traditional_indications": [
+        "肺虚有热证",
+        "咳嗽气促",
+        "咽干或咯血等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "儿科",
+        "肺虚",
+        "咳嗽"
+      ]
+    },
+    {
+      "id": "kai-xin-san",
+      "name": "开心散",
+      "aliases": [],
+      "category": "安神",
+      "source_works": [
+        "bei-ji-qian-jin-yao-fang"
+      ],
+      "traditional_actions": "传统方义概述：养心益智，安神定志。",
+      "traditional_pattern": "传统理论中用于心气不足、健忘等证候语境。",
+      "traditional_indications": [
+        "心气不足证",
+        "健忘",
+        "精神恍惚等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "健忘",
+        "心气不足",
+        "安神"
+      ]
+    },
+    {
+      "id": "chuan-xiong-cha-tiao-san",
+      "name": "川芎茶调散",
+      "aliases": [],
+      "category": "治风",
+      "source_works": [
+        "tai-ping-hui-min-he-ji-ju-fang"
+      ],
+      "traditional_actions": "传统方义概述：疏风止痛。",
+      "traditional_pattern": "传统理论中用于外感风邪上扰头目等证候语境。",
+      "traditional_indications": [
+        "风邪上扰证",
+        "偏正头痛",
+        "恶寒或鼻塞等传统表现"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "头痛",
+        "风邪",
+        "外感"
+      ]
+    },
+    {
+      "id": "zhi-sou-san",
+      "name": "止嗽散",
+      "aliases": [],
+      "category": "解表",
+      "source_works": [
+        "yi-xue-xin-wu"
+      ],
+      "traditional_actions": "传统方义概述：宣利肺气，疏风止咳。",
+      "traditional_pattern": "传统理论中用于风邪犯肺、咳嗽迁延等证候语境。",
+      "traditional_indications": [
+        "风邪犯肺咳嗽证",
+        "咳嗽咽痒",
+        "咯痰不爽"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "咳嗽",
+        "咽痒",
+        "肺气不宣"
+      ]
+    },
+    {
+      "id": "sheng-yang-yi-wei-tang",
+      "name": "升阳益胃汤",
+      "aliases": [],
+      "category": "补益",
+      "source_works": [
+        "pi-wei-lun"
+      ],
+      "traditional_actions": "传统方义概述：益气升阳，清热除湿。",
+      "traditional_pattern": "传统理论中用于脾胃气虚、湿郁化热等证候语境。",
+      "traditional_indications": [
+        "脾胃气虚湿郁证",
+        "肢体倦怠",
+        "食少、口苦或大便不调"
+      ],
+      "original_dose": "TODO / 待人工核对",
+      "modern_ref_dose": "TODO / 待人工核对",
+      "role": null,
+      "caution": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。",
+      "keywords": [
+        "脾胃气虚",
+        "湿郁",
+        "倦怠"
+      ]
     }
   ]
 }

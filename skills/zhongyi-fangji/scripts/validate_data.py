@@ -27,8 +27,18 @@ REQUIRED_FORMULA_KEYS = {
     "traditional_indications",
     "keywords",
 }
-OPTIONAL_FORMULA_KEYS = {"safety_notes"}
-CATEGORIES = {"解表", "清热", "泻下", "和解", "温里", "补益", "利水渗湿", "理血", "安神"}
+OPTIONAL_FORMULA_KEYS = {
+    "safety_notes",
+    "original_dose",
+    "modern_ref_dose",
+    "role",
+    "caution",
+}
+CATEGORIES = {
+    "解表", "清热", "泻下", "和解", "温里", "补益", "利水渗湿", "理血",
+    "安神", "化痰", "祛湿", "祛风湿", "消食", "固涩", "理气", "开窍",
+    "治燥", "止血", "治风",
+}
 SLUG_PATTERN = re.compile(r"^[a-z0-9-]+$")
 
 
@@ -80,10 +90,11 @@ def validate(data: dict[str, Any], schema: dict[str, Any]) -> int:
             _check_string(source["note"], f"{label}.note")
 
     formulas = data["formulas"]
-    if not isinstance(formulas, list) or not 30 <= len(formulas) <= 50:
-        _fail("formulas must contain between 30 and 50 entries")
+    if not isinstance(formulas, list) or len(formulas) < 30:
+        _fail("formulas must contain at least 30 entries")
     formula_ids: set[str] = set()
     formula_names: set[str] = set()
+    formula_aliases: set[str] = set()
     for index, formula in enumerate(formulas):
         label = f"formulas[{index}]"
         if not isinstance(formula, dict) or not REQUIRED_FORMULA_KEYS.issubset(formula):
@@ -98,11 +109,17 @@ def validate(data: dict[str, Any], schema: dict[str, Any]) -> int:
             _fail(f"duplicate formula id: {formula['id']}")
         if formula["name"] in formula_names:
             _fail(f"duplicate formula name: {formula['name']}")
+        if formula["name"] in formula_aliases:
+            _fail(f"formula name collides with an existing alias: {formula['name']}")
         formula_ids.add(formula["id"])
         formula_names.add(formula["name"])
         if formula["category"] not in CATEGORIES:
             _fail(f"{label}.category is not in the schema enum")
         _check_unique_strings(formula["aliases"], f"{label}.aliases")
+        for alias in formula["aliases"]:
+            if alias in formula_names or alias in formula_aliases:
+                _fail(f"duplicate or colliding formula alias: {alias}")
+            formula_aliases.add(alias)
         _check_unique_strings(
             formula["traditional_indications"],
             f"{label}.traditional_indications",
@@ -110,6 +127,20 @@ def validate(data: dict[str, Any], schema: dict[str, Any]) -> int:
         )
         if "safety_notes" in formula:
             _check_unique_strings(formula["safety_notes"], f"{label}.safety_notes", minimum=1)
+        if "original_dose" in formula and formula["original_dose"] is not None:
+            _check_string(formula["original_dose"], f"{label}.original_dose")
+        if "modern_ref_dose" in formula:
+            _check_string(formula["modern_ref_dose"], f"{label}.modern_ref_dose")
+        if "role" in formula and formula["role"] not in {None, "君", "臣", "佐", "使", "佐使"}:
+            _fail(f"{label}.role is not a supported role")
+        if "caution" in formula and formula["caution"] != (
+            "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。"
+        ):
+            _fail(f"{label}.caution must use the shared caution text")
+        if any(key in formula for key in ("original_dose", "modern_ref_dose", "role")):
+            required_reference_fields = {"original_dose", "modern_ref_dose", "role", "caution"}
+            if not required_reference_fields.issubset(formula):
+                _fail(f"{label} must include separated dose, role, and caution fields together")
         _check_unique_strings(formula["keywords"], f"{label}.keywords", minimum=2)
         _check_unique_strings(formula["source_works"], f"{label}.source_works", minimum=1)
         unknown_sources = set(formula["source_works"]) - source_ids

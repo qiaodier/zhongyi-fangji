@@ -26,7 +26,6 @@
     "formulas": {
       "type": "array",
       "minItems": 30,
-      "maxItems": 50,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -51,7 +50,7 @@
           },
           "category": {
             "type": "string",
-            "enum": ["解表", "清热", "泻下", "和解", "温里", "补益", "利水渗湿", "理血", "安神"]
+            "enum": ["解表", "清热", "泻下", "和解", "温里", "补益", "利水渗湿", "理血", "安神", "化痰", "祛湿", "祛风湿", "消食", "固涩", "理气", "开窍", "治燥", "止血", "治风"]
           },
           "source_works": {
             "type": "array",
@@ -66,6 +65,24 @@
             "minItems": 2,
             "items": { "type": "string", "minLength": 1 },
             "uniqueItems": true
+          },
+          "original_dose": {
+            "description": "古籍原书剂量及原单位；核验原典确未载时为 null，尚未核验时标为 TODO / 待人工核对。",
+            "type": ["string", "null"]
+          },
+          "modern_ref_dose": {
+            "description": "现代学习参考剂量，须独立于原书剂量；未核对时标为 TODO / 待人工核对。",
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "description": "君臣佐使标注；依据不足或有争议时为 null。",
+            "type": ["string", "null"],
+            "enum": ["君", "臣", "佐", "使", "佐使", null]
+          },
+          "caution": {
+            "type": "string",
+            "const": "仅供中医药文化学习参考，不可作为临床诊断或自行抓药依据。"
           },
           "safety_notes": {
             "type": "array",

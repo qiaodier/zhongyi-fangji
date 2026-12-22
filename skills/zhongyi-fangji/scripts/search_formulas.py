@@ -123,6 +123,13 @@ def main(argv: Optional[list[str]] = None) -> int:
         print(f"   古籍来源：{source_names}")
         for note in formula.get("safety_notes", []):
             print(f"   安全提示：{note}")
+        if "original_dose" in formula:
+            original_dose = formula["original_dose"]
+            original_dose = original_dose if original_dose is not None else "null（待核对）"
+            print(f"   古籍原书剂量：{original_dose}")
+            print(f"   现代学习参考剂量：{formula['modern_ref_dose']}")
+        if "caution" in formula:
+            print(f"   {formula['caution']}")
 
     print("提示：仅供传统方剂知识学习，不构成诊断、用药或剂量建议。")
     return 0
