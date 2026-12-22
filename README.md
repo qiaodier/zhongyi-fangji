@@ -1,6 +1,6 @@
 # 中医方剂古籍检索 Skill
 
-一个可离线使用的 Agent Skills 目录包 MVP：收录 48 首基础方，支持按方名、别名、传统方义、证候摘要、关键词和类别检索。
+一个可离线使用的 Agent Skills 目录包 MVP：收录 48 首基础方，支持按方名、别名、传统方义、传统对应病证/常见表现、证候摘要、关键词和类别检索。
 
 ## 兼容标准
 
@@ -39,6 +39,7 @@ Codex（用户级）：
     python3 skills/zhongyi-fangji/scripts/validate_data.py
     python3 skills/zhongyi-fangji/scripts/search_formulas.py --category 解表 无汗
     python3 skills/zhongyi-fangji/scripts/search_formulas.py 小柴胡汤 大柴胡汤
+    python3 skills/zhongyi-fangji/scripts/search_formulas.py 咳嗽
     python3 skills/zhongyi-fangji/scripts/search_formulas.py --category 补益 --json
 
 多个检索词按 OR 匹配；类别过滤可与关键词组合。JSON Schema 位于 skills/zhongyi-fangji/schema/formula.schema.json。
@@ -54,7 +55,7 @@ Codex（用户级）：
 
 ## 数据来源与整理说明
 
-来源字段指向《伤寒论》《金匮要略》《温病条辨》《太平惠民和剂局方》《小儿药证直诀》《脾胃论》《内外伤辨惑论》《备急千金要方》《景岳全书》等古籍；它表达常见文献归属，不代表逐条版本校勘或唯一“最早出处”。古籍原作属于公有领域；不同传本和整理版本可能有异文。本仓库不复制现代教材或特定现代版本的原文、方剂组成及剂量。方义、证候摘要和检索关键词由项目编写，属于学习用途的概述，尚需专业人员逐条复核。
+来源字段指向《伤寒论》《金匮要略》《温病条辨》《太平惠民和剂局方》《小儿药证直诀》《脾胃论》《内外伤辨惑论》《备急千金要方》《景岳全书》等古籍；它表达常见文献归属，不代表逐条版本校勘或唯一“最早出处”。古籍原作属于公有领域；不同传本和整理版本可能有异文。本仓库不复制现代教材或特定现代版本的原文、方剂组成及剂量。方义、证候摘要、传统病证/常见表现和检索关键词由项目编写，属于学习用途的概述，尚需专业人员逐条复核。traditional_indications 表示古典方书中的传统病证与表现，不等同于现代医学诊断，也不用于判断某个人是否适用方剂。
 
 代码和项目自编摘要以仓库 LICENSE 为准。古籍来源作品的公有领域属性不代表任何现代校注本、数据库或影印版本也可不受限制地复制。
 

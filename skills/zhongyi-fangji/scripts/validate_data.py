@@ -24,6 +24,7 @@ REQUIRED_FORMULA_KEYS = {
     "source_works",
     "traditional_actions",
     "traditional_pattern",
+    "traditional_indications",
     "keywords",
 }
 OPTIONAL_FORMULA_KEYS = {"safety_notes"}
@@ -102,6 +103,11 @@ def validate(data: dict[str, Any], schema: dict[str, Any]) -> int:
         if formula["category"] not in CATEGORIES:
             _fail(f"{label}.category is not in the schema enum")
         _check_unique_strings(formula["aliases"], f"{label}.aliases")
+        _check_unique_strings(
+            formula["traditional_indications"],
+            f"{label}.traditional_indications",
+            minimum=2,
+        )
         if "safety_notes" in formula:
             _check_unique_strings(formula["safety_notes"], f"{label}.safety_notes", minimum=1)
         _check_unique_strings(formula["keywords"], f"{label}.keywords", minimum=2)

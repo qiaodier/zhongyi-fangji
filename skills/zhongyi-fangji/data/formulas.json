@@ -66,6 +66,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：发汗解表，宣肺平喘。",
       "traditional_pattern": "传统理论中用于外感风寒、表实无汗并见肺气不宣的证候表述。",
+      "traditional_indications": ["外感风寒表实证","无汗、恶寒发热","喘咳"],
       "keywords": ["风寒", "无汗", "喘咳", "表实"]
     },
     {
@@ -76,6 +77,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：解肌发表，调和营卫。",
       "traditional_pattern": "传统理论中以外感风寒、营卫不和及汗出恶风等表述为主要辨证语境。",
+      "traditional_indications": ["外感风寒、营卫不和证","汗出恶风","鼻鸣、干呕"],
       "keywords": ["风寒", "汗出", "恶风", "营卫不和"]
     },
     {
@@ -86,6 +88,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：解肌发表，生津舒筋。",
       "traditional_pattern": "传统理论中用于风寒束表、项背不舒等证候语境。",
+      "traditional_indications": ["太阳病项背强证","无汗恶风","项背拘急"],
       "keywords": ["风寒", "项背强", "无汗", "太阳表证"]
     },
     {
@@ -96,6 +99,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：解表散寒，温肺化饮。",
       "traditional_pattern": "传统理论中用于外寒与内饮相兼、咳喘痰饮等证候语境。",
+      "traditional_indications": ["外寒内饮证","咳嗽气喘","痰涎清稀"],
       "keywords": ["外寒", "痰饮", "咳喘", "水饮"]
     },
     {
@@ -106,6 +110,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：宣肺泄热，止咳平喘。",
       "traditional_pattern": "传统理论中用于邪热壅肺、咳喘等证候语境。",
+      "traditional_indications": ["邪热壅肺证","咳嗽气喘","发热口渴"],
       "keywords": ["肺热", "咳嗽", "气喘", "邪热壅肺"]
     },
     {
@@ -116,6 +121,7 @@
       "source_works": ["wen-bing-tiao-bian"],
       "traditional_actions": "传统方义概述：辛凉透表，清热解毒。",
       "traditional_pattern": "传统温病理论中用于温邪初起、卫分证候等语境。",
+      "traditional_indications": ["温病初起卫分证","发热、微恶风","咽痛口渴"],
       "keywords": ["温病", "卫分", "发热", "咽痛"]
     },
     {
@@ -126,6 +132,7 @@
       "source_works": ["wen-bing-tiao-bian"],
       "traditional_actions": "传统方义概述：疏风清热，宣肺止咳。",
       "traditional_pattern": "传统温病理论中用于风温初起、肺卫不宣而咳嗽等语境。",
+      "traditional_indications": ["风温初起、肺卫不宣证","咳嗽","微热口渴"],
       "keywords": ["风温", "咳嗽", "肺卫", "微热"]
     },
     {
@@ -136,6 +143,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：清热生津。",
       "traditional_pattern": "传统理论中用于阳明气分热盛、壮热烦渴等证候语境。",
+      "traditional_indications": ["阳明气分热盛证","壮热汗出","烦渴"],
       "keywords": ["气分热盛", "壮热", "烦渴", "阳明"]
     },
     {
@@ -146,6 +154,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：清热益气，生津止渴。",
       "traditional_pattern": "传统理论中用于热盛耗津、兼见气津不足表现的证候语境。",
+      "traditional_indications": ["热盛气津两伤证","汗多烦渴","倦怠乏力"],
       "keywords": ["气津两伤", "烦渴", "热盛", "汗出"]
     },
     {
@@ -156,6 +165,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：清热生津，益气和胃。",
       "traditional_pattern": "传统理论中用于热病后期、余热未清而气津受伤等证候语境。",
+      "traditional_indications": ["热病后期余热未清证","虚烦口渴","气津不足"],
       "keywords": ["余热", "气津不足", "胃气不和", "虚烦"]
     },
     {
@@ -166,6 +176,7 @@
       "source_works": ["wen-bing-tiao-bian"],
       "traditional_actions": "传统方义概述：清营解毒，透热养阴。",
       "traditional_pattern": "传统温病理论中用于热入营分、营阴受伤等证候语境。",
+      "traditional_indications": ["热入营分证","身热夜甚","心烦或斑疹"],
       "keywords": ["营分", "温病", "身热", "心烦"]
     },
     {
@@ -176,6 +187,7 @@
       "source_works": ["wen-bing-tiao-bian"],
       "traditional_actions": "传统方义概述：养阴透热。",
       "traditional_pattern": "传统温病理论中用于温病后期、阴液受伤而余热未清等证候语境。",
+      "traditional_indications": ["阴虚余热未清证","夜热早凉","骨蒸盗汗"],
       "keywords": ["阴虚", "余热", "夜热", "温病后期"]
     },
     {
@@ -186,6 +198,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：解表清里，升清止利。",
       "traditional_pattern": "传统理论中用于表证未解、里热下利等证候语境。",
+      "traditional_indications": ["表邪未解、里热下利证","发热下利","腹痛"],
       "keywords": ["下利", "里热", "表未解", "葛根"]
     },
     {
@@ -196,6 +209,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：清宣郁热，除烦。",
       "traditional_pattern": "传统理论中用于热扰胸膈、虚烦不眠等证候语境。",
+      "traditional_indications": ["热扰胸膈证","心烦不眠","胸中烦闷"],
       "keywords": ["胸膈郁热", "虚烦", "不眠", "心中懊恼"]
     },
     {
@@ -206,6 +220,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：清热解毒，凉血止痢。",
       "traditional_pattern": "传统理论中用于热毒痢疾、下利脓血等证候语境。",
+      "traditional_indications": ["热毒痢疾证","下利脓血","腹痛里急"],
       "keywords": ["热毒", "痢疾", "脓血", "下利"]
     },
     {
@@ -216,6 +231,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：清热利湿退黄。",
       "traditional_pattern": "传统理论中用于湿热黄疸等证候语境。",
+      "traditional_indications": ["湿热黄疸证","身目发黄","小便不利"],
       "keywords": ["湿热", "黄疸", "小便不利", "腹满"]
     },
     {
@@ -226,6 +242,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：峻下热结。",
       "traditional_pattern": "传统理论中用于阳明腑实、燥屎内结等证候语境。",
+      "traditional_indications": ["阳明腑实证","腹满便秘","潮热谵语"],
       "keywords": ["腑实", "燥屎", "热结", "腹满"]
     },
     {
@@ -236,6 +253,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：轻下热结，除满消痞。",
       "traditional_pattern": "传统理论中用于阳明腑实较轻、燥结不甚等证候语境；具体与其他承气汤的比较见不同传本和方论。",
+      "traditional_indications": ["阳明腑实较轻证","腹胀便秘","潮热"],
       "keywords": ["阳明腑实", "痞满", "热结", "便秘"]
     },
     {
@@ -246,6 +264,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：缓下热结，调和胃气。",
       "traditional_pattern": "传统理论中用于胃肠燥热、腑气不畅等证候语境。",
+      "traditional_indications": ["胃肠燥热证","便秘","烦热口渴"],
       "keywords": ["胃肠燥热", "腑气不畅", "便秘", "烦热"]
     },
     {
@@ -256,6 +275,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：润肠泄热，行气通便。",
       "traditional_pattern": "传统理论中用于肠胃燥热、脾约便秘等证候语境。",
+      "traditional_indications": ["脾约、肠燥便秘证","大便干结","小便频数"],
       "keywords": ["肠燥", "便秘", "脾约", "润肠"]
     },
     {
@@ -266,6 +286,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：攻逐水饮。",
       "traditional_pattern": "传统理论中用于悬饮、水饮内停等证候语境；属峻逐水饮的古方。",
+      "traditional_indications": ["悬饮、水饮内停证","胸胁胀满疼痛","咳唾引痛"],
       "safety_notes": ["古方涉及峻烈逐水及有毒药物，严禁自行使用；仅供文献学习，任何医疗决策均需合格专业人员评估。"],
       "keywords": ["悬饮", "水饮", "胸胁", "峻下"]
     },
@@ -277,6 +298,7 @@
       "source_works": ["jin-gui-yao-lue"],
       "traditional_actions": "传统方义概述：温里散寒，通便止痛。",
       "traditional_pattern": "传统理论中用于寒积里实、胁腹疼痛等证候语境。",
+      "traditional_indications": ["寒积里实证","胁下偏痛","腹痛便秘"],
       "safety_notes": ["该古方涉及附子类药物，存在中毒风险；不得据古籍描述自行使用，需由合格医疗专业人员评估。"],
       "keywords": ["寒积", "里实", "腹痛", "便秘"]
     },
@@ -288,6 +310,7 @@
       "source_works": ["bei-ji-qian-jin-yao-fang"],
       "traditional_actions": "传统方义概述：温补脾阳，攻下冷积。",
       "traditional_pattern": "传统理论中用于脾阳不足、冷积内停等证候语境。",
+      "traditional_indications": ["脾阳不足、冷积内停证","腹痛便秘","四肢不温"],
       "keywords": ["脾阳不足", "冷积", "腹痛", "便秘"]
     },
     {
@@ -298,6 +321,7 @@
       "source_works": ["jing-yue-quan-shu"],
       "traditional_actions": "传统方义概述：温肾益精，润肠通便。",
       "traditional_pattern": "传统理论中用于肾阳不足、津液亏少所见的虚性便秘语境。",
+      "traditional_indications": ["肾虚津亏便秘证","大便秘结","腰膝酸软"],
       "keywords": ["肾虚", "虚性便秘", "润肠", "精亏"]
     },
     {
@@ -308,6 +332,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：和解少阳。",
       "traditional_pattern": "传统理论中用于少阳枢机不利、寒热往来等证候语境。",
+      "traditional_indications": ["少阳病证","寒热往来","胸胁苦满、口苦"],
       "keywords": ["少阳", "寒热往来", "胸胁苦满", "和解"]
     },
     {
@@ -318,6 +343,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：和解少阳，内泻热结。",
       "traditional_pattern": "传统理论中用于少阳与阳明里实相兼等证候语境。",
+      "traditional_indications": ["少阳兼里实证","寒热往来","胸胁苦满、便秘"],
       "keywords": ["少阳", "里实", "胸胁苦满", "便秘"]
     },
     {
@@ -328,6 +354,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：透邪解郁，疏肝理脾。",
       "traditional_pattern": "传统理论中用于阳郁厥逆、肝脾气机不畅等证候语境。",
+      "traditional_indications": ["阳郁厥逆证","手足不温","胁肋或脘腹胀痛"],
       "keywords": ["阳郁", "肝脾不和", "气机不畅", "胁肋"]
     },
     {
@@ -338,6 +365,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：寒热平调，散结除痞。",
       "traditional_pattern": "传统理论中用于寒热错杂、中焦升降失调所见心下痞等证候语境。",
+      "traditional_indications": ["寒热错杂、心下痞证","心下痞满","恶心呕吐或肠鸣下利"],
       "keywords": ["寒热错杂", "心下痞", "中焦", "呕"]
     },
     {
@@ -348,6 +376,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：降逆化痰，益气和胃。",
       "traditional_pattern": "传统理论中用于胃虚痰阻、气逆不降等证候语境。",
+      "traditional_indications": ["胃虚痰阻、气逆证","嗳气频作","呃逆、痰涎"],
       "keywords": ["胃虚", "痰阻", "嗳气", "气逆"]
     },
     {
@@ -358,6 +387,7 @@
       "source_works": ["tai-ping-hui-min-he-ji-ju-fang"],
       "traditional_actions": "传统方义概述：疏肝解郁，养血健脾。",
       "traditional_pattern": "传统理论中用于肝郁血虚、脾失健运等证候语境。",
+      "traditional_indications": ["肝郁血虚、脾弱证","胁肋胀痛","月经不调或倦怠食少"],
       "keywords": ["肝郁", "血虚", "脾虚", "胁痛"]
     },
     {
@@ -368,6 +398,7 @@
       "source_works": ["shang-han-lun", "jin-gui-yao-lue"],
       "traditional_actions": "传统方义概述：温中祛寒，补气健脾。",
       "traditional_pattern": "传统理论中用于中焦虚寒、脾胃运化失常等证候语境。",
+      "traditional_indications": ["脾胃虚寒证","脘腹冷痛","呕吐泄泻"],
       "keywords": ["中焦虚寒", "脾胃虚寒", "腹痛", "呕吐"]
     },
     {
@@ -378,6 +409,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：回阳救逆。",
       "traditional_pattern": "传统理论中用于少阴阳衰、四肢厥冷等危重证候的古典表述。",
+      "traditional_indications": ["少阴阳衰证","四肢厥冷","脉微等危重古典表现"],
       "safety_notes": ["该古方涉及附子类药物，存在中毒风险；不得据古籍描述自行使用，需由合格医疗专业人员评估。"],
       "keywords": ["少阴", "阳衰", "厥冷", "回阳"]
     },
@@ -389,6 +421,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：温经散寒，养血通脉。",
       "traditional_pattern": "传统理论中用于血虚寒厥、经脉失温等证候语境。",
+      "traditional_indications": ["血虚寒厥证","手足厥寒","脉细等古典脉象表述"],
       "keywords": ["血虚", "寒厥", "手足冷", "经脉"]
     },
     {
@@ -399,6 +432,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：温中补虚，降逆止呕。",
       "traditional_pattern": "传统理论中用于胃寒上逆、肝胃虚寒等证候语境。",
+      "traditional_indications": ["肝胃虚寒、浊阴上逆证","呕吐涎沫","巅顶头痛或胃脘冷痛"],
       "keywords": ["胃寒", "虚寒", "呕吐", "头痛"]
     },
     {
@@ -409,6 +443,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：温中补虚，和里缓急。",
       "traditional_pattern": "传统理论中用于中焦虚寒、腹中拘急疼痛等证候语境。",
+      "traditional_indications": ["中焦虚寒、虚劳里急证","腹中拘急疼痛","喜温喜按、倦怠"],
       "keywords": ["中焦虚寒", "腹痛", "虚劳", "缓急"]
     },
     {
@@ -419,6 +454,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：温阳利水。",
       "traditional_pattern": "传统理论中用于脾肾阳虚、水气内停等证候语境。",
+      "traditional_indications": ["脾肾阳虚、水气内停证","小便不利或水肿","眩悸、四肢沉重"],
       "keywords": ["阳虚", "水气", "眩悸", "小便不利"]
     },
     {
@@ -429,6 +465,7 @@
       "source_works": ["tai-ping-hui-min-he-ji-ju-fang"],
       "traditional_actions": "传统方义概述：益气健脾。",
       "traditional_pattern": "传统理论中用于脾胃气虚、运化乏力等证候语境。",
+      "traditional_indications": ["脾胃气虚证","食少便溏","倦怠乏力"],
       "keywords": ["脾胃气虚", "乏力", "食少", "气短"]
     },
     {
@@ -439,6 +476,7 @@
       "source_works": ["tai-ping-hui-min-he-ji-ju-fang"],
       "traditional_actions": "传统方义概述：补血调血。",
       "traditional_pattern": "传统理论中用于营血不足等证候语境，常见于传统妇科方论。",
+      "traditional_indications": ["营血不足证","面色少华、头晕","月经量少或不调"],
       "keywords": ["血虚", "营血不足", "月经", "调血"]
     },
     {
@@ -449,6 +487,7 @@
       "source_works": ["xiao-er-yao-zheng-zhi-jue"],
       "traditional_actions": "传统方义概述：滋补肝肾。",
       "traditional_pattern": "传统理论中用于肝肾阴虚等证候语境。",
+      "traditional_indications": ["肝肾阴虚证","腰膝酸软","潮热盗汗"],
       "keywords": ["肝肾阴虚", "腰膝酸软", "潮热", "滋阴"]
     },
     {
@@ -459,6 +498,7 @@
       "source_works": ["pi-wei-lun"],
       "traditional_actions": "传统方义概述：补中益气，升阳举陷。",
       "traditional_pattern": "传统理论中用于中气不足、清阳不升等证候语境。",
+      "traditional_indications": ["中气不足、清阳不升证","倦怠乏力、食少","久泻或气虚下陷的古典表述"],
       "keywords": ["中气不足", "气虚", "升阳", "乏力"]
     },
     {
@@ -469,6 +509,7 @@
       "source_works": ["nei-wai-shang-bian-huo-lun"],
       "traditional_actions": "传统方义概述：补气生血。",
       "traditional_pattern": "传统理论中用于血虚而气亦不足等证候语境。",
+      "traditional_indications": ["气血不足证","倦怠乏力","肌热面赤的古典表述"],
       "keywords": ["血虚", "气虚", "补气生血", "发热"]
     },
     {
@@ -479,6 +520,7 @@
       "source_works": ["jin-gui-yao-lue"],
       "traditional_actions": "传统方义概述：温补肾阳，化气行水。",
       "traditional_pattern": "传统理论中用于肾阳不足、气化不利等证候语境。",
+      "traditional_indications": ["肾阳不足、气化不利证","腰膝酸软、畏寒","小便不利或频数"],
       "keywords": ["肾阳不足", "气化", "腰膝", "小便"]
     },
     {
@@ -489,6 +531,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：利水渗湿，温阳化气。",
       "traditional_pattern": "传统理论中用于水湿内停、膀胱气化不利等证候语境。",
+      "traditional_indications": ["膀胱气化不利、水湿内停证","小便不利","口渴、眩晕或水肿"],
       "keywords": ["水湿", "小便不利", "水饮", "气化"]
     },
     {
@@ -499,6 +542,7 @@
       "source_works": ["shang-han-lun"],
       "traditional_actions": "传统方义概述：利水养阴清热。",
       "traditional_pattern": "传统理论中用于水热互结、兼有阴津受伤等证候语境。",
+      "traditional_indications": ["水热互结证","小便不利","发热口渴"],
       "keywords": ["水热", "小便不利", "阴伤", "发热"]
     },
     {
@@ -509,6 +553,7 @@
       "source_works": ["jin-gui-yao-lue"],
       "traditional_actions": "传统方义概述：温阳化饮，健脾利水。",
       "traditional_pattern": "传统理论中用于中阳不足、水饮上逆等证候语境。",
+      "traditional_indications": ["中阳不足、水饮上逆证","心悸眩晕","胸胁支满、短气"],
       "keywords": ["水饮", "中阳不足", "心悸", "眩晕"]
     },
     {
@@ -519,6 +564,7 @@
       "source_works": ["jin-gui-yao-lue"],
       "traditional_actions": "传统方义概述：养血安神，清热除烦。",
       "traditional_pattern": "传统理论中用于虚劳、虚烦不眠等证候语境。",
+      "traditional_indications": ["虚劳虚烦不眠证","失眠多梦","心悸盗汗"],
       "keywords": ["虚烦", "不眠", "心悸", "养血"]
     },
     {
@@ -529,6 +575,7 @@
       "source_works": ["jin-gui-yao-lue"],
       "traditional_actions": "传统方义概述：活血化瘀，缓消癥块。",
       "traditional_pattern": "传统理论中用于瘀血阻滞、癥积等证候语境。",
+      "traditional_indications": ["瘀血内阻证","少腹宿有癥块","经行腹痛等古典妇科表述"],
       "safety_notes": ["孕期、异常出血或合用抗凝/抗血小板药物时不得自行使用；应先咨询合格医疗专业人员。"],
       "keywords": ["瘀血", "癥积", "活血", "冲任"]
     },
@@ -540,6 +587,7 @@
       "source_works": ["jin-gui-yao-lue"],
       "traditional_actions": "传统方义概述：温经散寒，养血祛瘀。",
       "traditional_pattern": "传统理论中用于冲任虚寒、瘀血内阻等证候语境。",
+      "traditional_indications": ["冲任虚寒、瘀血阻滞证","月经不调或经行腹痛","手掌烦热、唇口干燥"],
       "keywords": ["冲任", "虚寒", "瘀血", "月经"]
     }
   ]

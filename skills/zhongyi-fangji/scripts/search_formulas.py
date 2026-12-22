@@ -45,6 +45,7 @@ def search(
             *aliases,
             formula["traditional_actions"].casefold(),
             formula["traditional_pattern"].casefold(),
+            *(indication.casefold() for indication in formula["traditional_indications"]),
             *(note.casefold() for note in formula.get("safety_notes", [])),
             *(keyword.casefold() for keyword in formula["keywords"]),
         ]
@@ -118,6 +119,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         print(f"{index}. {formula['name']}{aliases}｜类别：{formula['category']}")
         print(f"   {formula['traditional_actions']}")
         print(f"   传统证候概述：{formula['traditional_pattern']}")
+        print(f"   传统对应病证/常见表现：{'；'.join(formula['traditional_indications'])}")
         print(f"   古籍来源：{source_names}")
         for note in formula.get("safety_notes", []):
             print(f"   安全提示：{note}")
